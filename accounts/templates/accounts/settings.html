@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Settings</title>
+</head>
+<body>
+    <h1>User Settings</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>Theme:</label>
+        <input type="text" name="theme" placeholder="Dark or Light">
+
+        <br><br>
+
+        <label>Language:</label>
+        <input type="text" name="language" placeholder="English">
+
+        <br><br>
+
+        <button type="submit">Save Settings</button>
+    </form>
+</body>
+</html>
